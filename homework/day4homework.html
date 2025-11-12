@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<!-- You are creating a simple game result generator for a beginner-level web game.
+Create a script that:
+Randomly picks a number between 1 and 50 (representing a mystery level).
+Takes a user input score (as a string, e.g., "45") and converts it into a number.
+Shows the absolute difference between the mystery level and the user's score.
+Calculates and logs the square root of the user’s score.
+Logs the value of Pi (?) using a math property.
+Uses implicit conversion to multiply the string "20" by 5.
+Uses the Math.max() and Math.min() methods to display the highest and lowest values among 10, 20, and the mystery level. -->
+<body>
+	<input type="text" name="user" id = "user1">
+<script>
+	let pick = Math.floor(Math.random()*50)+1;
+	let input = parseInt("45");
+	let diff = Math.abs(pick-input);
+	let square = Math.sqrt(input);
+	let multi = "20"*5;
+	let high = Math.max(10,20);
+	let small = Math.min(10,20);
+	console.log("random number between 1 to 50 is :"+pick)
+	console.log("user input type after typeconversion "+typeof(input)+input);
+	console.log("difference :\t"+diff);
+	console.log("square root :"+square);
+	console.log(multi);
+	console.log("highest nuumber :"+high + "small number"+small);
+	console.log(Math.PI);
+
+</script>
+</body>
+</html>

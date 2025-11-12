@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>User profile</title>
+</head>
+<body>
+	<script>
+		let userProfile = {
+			username:"user123",bio:" I LOVE coding! JavaScript is Great!!! "
+		}
+		function cleanUserProfile(profile){
+			let cleanuser = profile.username.trim().toLowerCase();
+			let cleanbio = profile.bio.trim().toLowerCase();
+			cleanbio = cleanbio.replace("JavaScript","js");
+			let count = cleanbio.length;
+			return {
+				username:cleanuser,bio:cleanbio,length:count
+
+			}
+		}
+		let output = cleanUserProfile(userProfile);
+		console.log(output);
+	</script>
+</body>
+</html>

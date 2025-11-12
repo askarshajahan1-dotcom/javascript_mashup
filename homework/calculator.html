@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+<script>
+	var riceprice = 45; 
+	var wheatprice=55; 
+	var sugarprice=60;
+	let riceqty =3; let wheatqty=2; let sugarqty=4;
+	console.log('price lis')
+	console.log('riceprice:',riceprice)
+	console.log('wheatprice',wheatprice) 
+	console.log('sugarprice',sugarprice)
+	console.log('customer purchase quatity')
+	console.log('rice',riceqty)
+	console.log('wheat',wheatqty)
+	console.log('sugar',sugarqty)
+	console.log('total bill')
+	let total = riceprice*riceqty+wheatprice*wheatqty+sugarprice*sugarqty;
+	console.log('total bill amount',total)
+	console.log('bill after changing the quatity')
+	wheatqty=5;
+	let update_total = riceprice*riceqty+wheatprice*wheatqty+sugarprice*sugarqty;
+	console.log('total bill amount',update_total)
+
+</script>
+</body>
+</html>
